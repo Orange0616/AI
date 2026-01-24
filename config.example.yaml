@@ -1,0 +1,4 @@
+rss_url: "https://rss.example.com/wechat"
+output_dir: "/data/wechat_exports"
+state_file: "state.json"
+keep_days: 30
